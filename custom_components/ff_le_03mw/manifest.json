@@ -1,0 +1,12 @@
+{
+  "domain": "ff_le_03mw",
+  "name": "F&F LE-03MW (Modbus TCP)",
+  "version": "2026.3.23.22",
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "codeowners": [],
+  "requirements": [],
+  "loggers": [
+    "custom_components.ff_le_03mw"
+  ]
+}

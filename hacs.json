@@ -1,0 +1,7 @@
+{
+  "name": "F&F LE-03MW (Modbus TCP)",
+  "content_in_root": false,
+  "country": ["PL"],
+  "homeassistant": "2026.3.0",
+  "render_readme": true
+}
